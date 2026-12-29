@@ -8,7 +8,7 @@ export class tableauBord {
     }
 
     element = {
-        bt_decnx: () => this.page.locator("bouton-deconnexion"),
+        bt_decnx: () => this.page.locator("#bouton-deconnexion"),
         
     }
 

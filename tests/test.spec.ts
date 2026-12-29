@@ -1,7 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { ConnexionPage } from '../Pages/Connexion.page';
 import { tableauBord } from '../Pages/tableaudebord.page';
-import { tableauBord } from '../Pages/tableaudebord.page';
 
 let cp: ConnexionPage
 let tab: tableauBord
@@ -19,7 +18,7 @@ test('Login with valid creditienl', async ({ page }) => {
 
  
   await cp.saisirEmail("admin@flydesk.test")
-  await cp.saisirPassword("Gestionnaire")
+  await cp.saisirPassword("Password123!")
   await cp.cliquebutton()
   await expect(page).toHaveURL("https://flydesk.thrundrz.fr/tableau-de-bord")
   await expect(tab.getBtDeconnexion()).toBeVisible()
